@@ -1,0 +1,27 @@
+# docker-compose.yml (root)
+version: '3.8'
+services:
+  auth-service:
+    build: ./services/auth-service
+    ports: ["3001:3001"]
+    env_file: ./services/auth-service/.env
+
+  news-service:
+    build: ./services/news-service
+    ports: ["3002:3002"]
+    env_file: ./services/news-service/.env
+
+  feed-service:
+    build: ./services/feed-service
+    ports: ["3003:3003"]
+    env_file: ./services/feed-service/.env
+
+  ai-service:
+    build: ./services/ai-service
+    ports: ["3004:3004"]
+    env_file: ./services/ai-service/.env
+
+  notification-service:
+    build: ./services/notification-service
+    ports: ["3005:3005"]
+    env_file: ./services/notification-service/.env
